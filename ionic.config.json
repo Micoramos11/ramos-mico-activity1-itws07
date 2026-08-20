@@ -1,0 +1,7 @@
+{
+  "name": "activity_lab",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
